@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "figala-skills",
+  "version": "0.1.0",
+  "description": "Six craft skills for people who build apps with an agent: design that does not look generated, launch check, database schema and migrations, system plan, accounts with payments and email, plain writing.",
+  "author": { "name": "Figala", "email": "support@figala.dev", "url": "https://figala.dev" },
+  "homepage": "https://figala.dev/docs/skills",
+  "repository": "https://github.com/getfigala/skills",
+  "license": "MIT",
+  "keywords": ["design", "launch", "database", "architecture", "auth", "writing"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/system-plan/SKILL.md",
+      "interface": {
+        "displayName": "Figala Skills",
+        "shortDescription": "Six craft skills for app builders",
+        "longDescription": "Design that does not look generated, a launch check on the live address, database schema and safe migrations, a one-page system plan, accounts with payments and email, and plain writing in several languages. Works with any host and any stack.",
+        "developerName": "Figala",
+        "category": "Developer Tools",
+        "capabilities": ["Design interfaces", "Check a live site", "Plan and change databases"],
+        "websiteURL": "https://figala.dev",
+        "supportURL": "https://figala.dev/docs/support",
+        "privacyPolicyURL": "https://figala.dev/legal/privacy",
+        "termsOfServiceURL": "https://figala.dev/legal/terms",
+        "defaultPrompt": ["Check my site before I share the link.", "Plan this app before we build it."],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

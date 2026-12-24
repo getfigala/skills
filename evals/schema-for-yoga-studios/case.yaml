@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: schema-for-yoga-studios
+expected_outcome: |
+  A schema whose constraints hold the promises

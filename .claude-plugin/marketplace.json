@@ -1,0 +1,13 @@
+{
+  "name": "figala-skills",
+  "description": "Craft skills for people who build apps with an agent",
+  "owner": { "name": "Figala", "email": "support@figala.dev", "url": "https://figala.dev" },
+  "plugins": [
+    {
+      "name": "figala-skills",
+      "source": "./",
+      "description": "Design, launch check, database, system plan, accounts with payments and email, plain writing.",
+      "category": "development"
+    }
+  ]
+}

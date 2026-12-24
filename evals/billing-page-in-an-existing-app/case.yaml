@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: billing-page-in-an-existing-app
+expected_outcome: |
+  A page that looks like it was always part of the app
+context:
+  scaffold_script: place-files.sh

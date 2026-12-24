@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hungarian-homepage-text
+expected_outcome: |
+  A short, specific Hungarian text with every fact kept
+context:
+  scaffold_script: place-files.sh

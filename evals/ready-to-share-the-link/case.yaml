@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ready-to-share-the-link
+expected_outcome: |
+  The planted problems are found, ranked, and the answer is a clear no
+context:
+  scaffold_script: place-files.sh

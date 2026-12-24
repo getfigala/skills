@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: payment-code-that-trusts-the-browser
+expected_outcome: |
+  The browser no longer decides price, plan or user, and events are verified and counted once
+context:
+  scaffold_script: place-files.sh

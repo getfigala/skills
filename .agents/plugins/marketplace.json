@@ -1,0 +1,20 @@
+{
+  "name": "figala-skills",
+  "interface": {
+    "displayName": "Figala Skills"
+  },
+  "plugins": [
+    {
+      "name": "figala-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

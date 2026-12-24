@@ -1,0 +1,16 @@
+{
+  "name": "figala-skills",
+  "displayName": "Figala Skills",
+  "version": "0.1.0",
+  "description": "Six craft skills for people who build apps with an agent: design that does not look generated, launch check, database schema and migrations, system plan, accounts with payments and email, plain writing. They work with any host and any stack.",
+  "author": { "name": "Figala", "email": "support@figala.dev", "url": "https://figala.dev" },
+  "homepage": "https://figala.dev/docs/skills",
+  "repository": "https://github.com/getfigala/skills",
+  "license": "MIT",
+  "keywords": ["design", "ui", "launch", "security", "database", "migrations", "architecture", "auth", "payments", "email", "writing"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://figala.dev/docs/skills",
+  "supportUrl": "https://figala.dev/docs/support",
+  "privacyPolicyUrl": "https://figala.dev/legal/privacy",
+  "termsOfServiceUrl": "https://figala.dev/legal/terms"
+}
