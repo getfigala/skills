@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "figala-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Six craft skills for people who build apps with an agent: design that does not look generated, launch check, database schema and migrations, system plan, accounts with payments and email, plain writing.",
   "author": { "name": "Figala", "email": "support@figala.dev", "url": "https://figala.dev" },
   "homepage": "https://figala.dev/docs/skills",
@@ -22,9 +22,7 @@
         "supportURL": "https://figala.dev/docs/support",
         "privacyPolicyURL": "https://figala.dev/legal/privacy",
         "termsOfServiceURL": "https://figala.dev/legal/terms",
-        "defaultPrompt": ["Check my site before I share the link.", "Plan this app before we build it."],
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "defaultPrompt": ["Check my site before I share the link.", "Plan this app before we build it."]
       }
     }
   }
